@@ -1,0 +1,18 @@
+body {
+  background-color: #070a52;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+div {
+  background-color: #d21312;
+  padding: 100px;
+}
+
+button {
+  background-color: #070a52;
+  color: white;
+  padding: 10px 20px;
+}
